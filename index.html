@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranjeet Digital Photo Studio - Digital Business Card</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#fbbf24',
+                            dark: '#0f172a',
+                            cardDark: '#1e293b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom Theme Variables & Styles */
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .theme-light { background-color: #f1f5f9; color: #0f172a; }
+        .theme-light .card-bg { background-color: #ffffff; color: #0f172a; border-color: #e2e8f0; }
+        .theme-light select, .theme-light input, .theme-light textarea { background-color: #f8fafc; color: #0f172a; border-color: #cbd5e1; }
+
+        .theme-dark { background-color: #0b0f19; color: #f8fafc; }
+        .theme-dark .card-bg { background-color: #111827; color: #f8fafc; border-color: #1f2937; }
+        .theme-dark select, .theme-dark input, .theme-dark textarea { background-color: #1f2937; color: #f8fafc; border-color: #374151; }
+
+        .theme-emerald { background-color: #064e3b; color: #ecfdf5; }
+        .theme-emerald .card-bg { background-color: #065f46; color: #ecfdf5; border-color: #047857; }
+        .theme-emerald select, .theme-emerald input, .theme-emerald textarea { background-color: #047857; color: #ecfdf5; border-color: #059669; }
+
+        .theme-sunset { background-color: #451a03; color: #ffedd5; }
+        .theme-sunset .card-bg { background-color: #78350f; color: #ffedd5; border-color: #9a3412; }
+        .theme-sunset select, .theme-sunset input, .theme-sunset textarea { background-color: #9a3412; color: #ffedd5; border-color: #c2410c; }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
+        ::-webkit-scrollbar-thumb { background: rgba(251,191,36,0.5); border-radius: 3px; }
+    </style>
+</head>
+<body class="theme-dark font-sans antialiased min-h-screen flex flex-col items-center justify-start pb-12">
+
+    <!-- TOP DEVELOPER PROMOTIONAL BAR -->
+    <header class="w-full bg-slate-900 border-b border-slate-800 text-slate-300 px-4 py-2.5 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2 shadow-md z-50">
+        <div class="flex items-center gap-2 font-medium">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Create your customise digital card/Websites & more....</span>
+        </div>
+        <div class="flex items-center gap-2">
+            <a href="https://wa.me/918273808467?text=Hi,%20I%20want%20to%20get%20a%20custom%20digital%20business%20card/website%20designed." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1 rounded-full font-semibold flex items-center gap-1.5 shadow transition-all">
+                <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp Us
+            </a>
+            <a href="https://anshulcreator008.github.io/it-services/" target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-950 px-3 py-1 rounded-full font-bold shadow transition-all">
+                Visit Us <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER CARD -->
+    <main class="w-full max-w-md card-bg shadow-2xl rounded-b-3xl overflow-hidden relative border-x border-b transition-all duration-300">
+
+        <!-- SETTINGS BAR (Theme & Language Selectors) -->
+        <div class="absolute top-3 right-3 z-30 flex items-center gap-2 bg-black/40 backdrop-blur-md p-1.5 rounded-full border border-white/10 shadow-lg">
+            <!-- Language Dropdown -->
+            <select id="langSwitch" onchange="switchLanguage(this.value)" class="text-xs font-semibold px-2 py-1 rounded-full border outline-none cursor-pointer">
+                <option value="en">English</option>
+                <option value="hi">हिंदी</option>
+            </select>
+            <!-- Theme Dropdown -->
+            <select id="themeSwitch" onchange="switchTheme(this.value)" class="text-xs font-semibold px-2 py-1 rounded-full border outline-none cursor-pointer">
+                <option value="theme-dark">Dark</option>
+                <option value="theme-light">Light</option>
+                <option value="theme-emerald">Emerald</option>
+                <option value="theme-sunset">Sunset</option>
+            </select>
+        </div>
+
+        <!-- 1. HERO FACADE BANNER & OVERLAPPING LOGO HEADER -->
+        <div class="relative w-full h-44 bg-gradient-to-r from-amber-700 via-yellow-600 to-amber-900 overflow-hidden flex items-end">
+            <!-- Vector Clipart Icons Pattern Overlay (No Images Policy) -->
+            <div class="absolute inset-0 opacity-20 pointer-events-none flex flex-wrap gap-6 p-4 justify-around items-center text-white text-2xl">
+                <i class="fa-solid fa-camera-retro"></i>
+                <i class="fa-solid fa-image"></i>
+                <i class="fa-solid fa-video"></i>
+                <i class="fa-solid fa-film"></i>
+                <i class="fa-solid fa-photo-film"></i>
+                <i class="fa-solid fa-print"></i>
+                <i class="fa-solid fa-plane"></i>
+                <i class="fa-solid fa-gift"></i>
+                <i class="fa-solid fa-cake-candles"></i>
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+
+        <!-- Logo & Business Name Section (Overlapping Layout Rule) -->
+        <div class="px-5 pb-4 relative flex items-end gap-4 -mt-10 z-20">
+            <!-- Left-side Overlapping Logo Container -->
+            <div class="w-24 h-24 rounded-2xl bg-slate-900 border-4 border-amber-500 shadow-2xl flex flex-col items-center justify-center text-amber-400 shrink-0 transform hover:scale-105 transition-transform">
+                <i class="fa-solid fa-camera-retro text-3xl mb-1"></i>
+                <span class="text-[9px] font-extrabold tracking-widest uppercase text-amber-200">RD STUDIO</span>
+            </div>
+            <!-- Business Name Right Next to Logo -->
+            <div class="pt-8">
+                <h1 id="bizTitle" class="text-xl sm:text-2xl font-black tracking-tight text-amber-400 drop-shadow-sm leading-tight">
+                    रंजीत डिजिटल फोटो स्टूडियो
+                </h1>
+                <p id="bizSubtitle" class="text-xs font-medium text-slate-300 opacity-90">
+                    Professional Photography & Videography Services
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. QUICK ACTION BAR -->
+        <div class="px-5 py-3 grid grid-cols-4 gap-2 border-y border-white/10 bg-black/10">
+            <a href="tel:7536835809" class="flex flex-col items-center justify-center p-2 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 border border-amber-500/30 transition-all group">
+                <i class="fa-solid fa-phone text-lg mb-1 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[10px] font-semibold" data-i18n="call">Call</span>
+            </a>
+            <a href="https://wa.me/917536835809?text=Hi,%20I%20found%20your%20Digital%20Business%20Card.%20I%20would%20like%20to%20know%20more%20about%20your%20photography%20services." target="_blank" class="flex flex-col items-center justify-center p-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 transition-all group">
+                <i class="fa-brands fa-whatsapp text-lg mb-1 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[10px] font-semibold" data-i18n="whatsapp">WhatsApp</span>
+            </a>
+            <a href="https://maps.google.com/?q=Gram+Basait,+Kishani,+Mainpuri" target="_blank" class="flex flex-col items-center justify-center p-2 rounded-xl bg-blue-500/10 hover:bg-blue-500/20 text-blue-400 border border-blue-500/30 transition-all group">
+                <i class="fa-solid fa-location-dot text-lg mb-1 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[10px] font-semibold" data-i18n="direction">Directions</span>
+            </a>
+            <a href="#inquirySection" class="flex flex-col items-center justify-center p-2 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-400 border border-purple-500/30 transition-all group">
+                <i class="fa-solid fa-envelope text-lg mb-1 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[10px] font-semibold" data-i18n="inquiry">Inquiry</span>
+            </a>
+        </div>
+
+        <!-- 3. BUSINESS RATING & REVIEWS CARD -->
+        <div class="px-5 py-4">
+            <div class="p-3 rounded-2xl bg-black/20 border border-white/5 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-lg">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="font-bold ml-1 text-white">4.9 / 5.0</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400" data-i18n="reviewsCount">Based on 150+ Happy Client Reviews</p>
+                    </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-amber-500/10 text-amber-400 border border-amber-500/30">Verified</span>
+            </div>
+        </div>
+
+        <!-- 4. POPULAR ITEMS / SERVICES GRID (With Prices & Direct Orders) -->
+        <div class="px-5 pb-6">
+            <h2 class="text-sm font-bold tracking-wider uppercase text-amber-400 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-camera"></i> <span data-i18n="servicesTitle">Popular Services & Packages</span>
+            </h2>
+            <div class="space-y-3">
+                <!-- Service 1 -->
+                <div class="p-3.5 rounded-2xl bg-black/20 border border-white/5 flex flex-col justify-between gap-3 hover:border-amber-500/40 transition-all">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="font-bold text-sm text-white" data-i18n="s1_title">1) फोटो फ्रेम & कैनवास प्रिंट (Frames & Canvas)</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1" data-i18n="s1_desc">Customized designer photo frames, wall clocks & canvas prints.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                        <span class="text-amber-400 font-extrabold text-sm">₹300 +</span>
+                        <button onclick="orderService('फोटो फ्रेम & कैनवास प्रिंट (Frames & Canvas)', '₹300 +')" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3 py-1.5 rounded-xl font-semibold flex items-center gap-1.5 shadow transition-all">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="orderBtn">Order via WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-3.5 rounded-2xl bg-black/20 border border-white/5 flex flex-col justify-between gap-3 hover:border-amber-500/40 transition-all">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="font-bold text-sm text-white" data-i18n="s2_title">2) बर्थडे शूट (Birthday shoot)</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1" data-i18n="s2_desc">Special kids & adult birthday party photography & videography.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                        <span class="text-amber-400 font-extrabold text-sm">₹2500 +</span>
+                        <button onclick="orderService('बर्थडे शूट (Birthday shoot)', '₹2500 +')" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3 py-1.5 rounded-xl font-semibold flex items-center gap-1.5 shadow transition-all">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="orderBtn">Order via WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-3.5 rounded-2xl bg-black/20 border border-white/5 flex flex-col justify-between gap-3 hover:border-amber-500/40 transition-all">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="font-bold text-sm text-white" data-i18n="s3_title">3) विवाह शूट (Wedding Shoot)</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1" data-i18n="s3_desc">Photography, videography and drone (coverage & albums Pendrive Video).</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                        <span class="text-amber-400 font-extrabold text-sm">₹15000 +</span>
+                        <button onclick="orderService('विवाह शूट (Wedding Shoot)', '₹15000 +')" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3 py-1.5 rounded-xl font-semibold flex items-center gap-1.5 shadow transition-all">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="orderBtn">Order via WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="p-3.5 rounded-2xl bg-black/20 border border-white/5 flex flex-col justify-between gap-3 hover:border-amber-500/40 transition-all">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="font-bold text-sm text-white" data-i18n="s4_title">4) विवाह शूट पैकेज (Wedding Shoot Package)</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1" data-i18n="s4_desc">Wedding photography, traditional videography & candid shoot + Drone (coverage & Best albums, Pendrive Video + (1) photoframe).</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                        <span class="text-amber-400 font-extrabold text-sm">₹35000 +</span>
+                        <button onclick="orderService('विवाह शूट पैकेज (Wedding Shoot Package)', '₹35000 +')" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3 py-1.5 rounded-xl font-semibold flex items-center gap-1.5 shadow transition-all">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="orderBtn">Order via WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="p-3.5 rounded-2xl bg-black/20 border border-white/5 flex flex-col justify-between gap-3 hover:border-amber-500/40 transition-all">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h3 class="font-bold text-sm text-white" data-i18n="s5_title">5) विवाह शूट प्रीमियम पैकेज (Wedding Shoot Premium Package)</h3>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1" data-i18n="s5_desc">Wedding photography, traditional videography candid shoot & cinematic videography teaser and Drone (coverage & premium albums) pendrive video & 1 Teaser, 1 premium photoframe.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                        <span class="text-amber-400 font-extrabold text-sm">₹55000</span>
+                        <button onclick="orderService('विवाह शूट प्रीमियम पैकेज (Wedding Shoot Premium Package)', '₹55000')" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3 py-1.5 rounded-xl font-semibold flex items-center gap-1.5 shadow transition-all">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="orderBtn">Order via WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. HOURS & LOCATION DETAILS -->
+        <div class="px-5 pb-6">
+            <div class="p-4 rounded-2xl bg-black/20 border border-white/5 space-y-3">
+                <div class="flex items-start gap-3">
+                    <div class="w-8 h-8 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400 shrink-0 mt-0.5">
+                        <i class="fa-solid fa-clock text-sm"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase text-amber-400 tracking-wider" data-i18n="hoursTitle">Operating Hours</h4>
+                        <p class="text-xs text-slate-300 mt-0.5" data-i18n="hoursValue">Monday - Sunday: 8:00 AM - 9:00 PM (Open All Days)</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 pt-3 border-t border-white/5">
+                    <div class="w-8 h-8 rounded-xl bg-blue-500/20 flex items-center justify-center text-blue-400 shrink-0 mt-0.5">
+                        <i class="fa-solid fa-map-location-dot text-sm"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase text-blue-400 tracking-wider" data-i18n="addressTitle">Studio Location</h4>
+                        <p class="text-xs text-slate-300 mt-0.5" data-i18n="addressValue">ग्राम बसैत, किसनी, मैनपुरी (Gram Basait, Kishani, Mainpuri, UP)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. INTERACTIVE WHATSAPP GENERAL INQUIRY FORM -->
+        <div id="inquirySection" class="px-5 pb-6">
+            <div class="p-4 rounded-2xl bg-black/20 border border-white/5">
+                <h3 class="text-sm font-bold text-amber-400 uppercase tracking-wider mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i> <span data-i18n="inquiryTitle">Send Quick Inquiry</span>
+                </h3>
+                <form id="inquiryForm" onsubmit="sendGeneralInquiry(event)" class="space-y-3">
+                    <div>
+                        <label class="block text-[11px] font-semibold text-slate-300 mb-1" data-i18n="nameLabel">Your Name</label>
+                        <input type="text" id="inquirerName" required placeholder="Enter your full name" class="w-full text-xs px-3 py-2 rounded-xl border outline-none focus:border-amber-500 transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-semibold text-slate-300 mb-1" data-i18n="serviceLabel">Select Service</label>
+                        <select id="inquirerService" class="w-full text-xs px-3 py-2 rounded-xl border outline-none focus:border-amber-500 transition-all">
+                            <option value="Photo Frame / Canvas Print">फोटो फ्रेम & कैनवास प्रिंट</option>
+                            <option value="Birthday Shoot">बर्थडे शूट</option>
+                            <option value="Wedding Shoot">विवाह शूट</option>
+                            <option value="Wedding Shoot Package">विवाह शूट पैकेज</option>
+                            <option value="Wedding Shoot Premium Package">विवाह शूट प्रीमियम पैकेज</option>
+                            <option value="General Inquiry">अन्य सामान्य पूछताछ (General Inquiry)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-semibold text-slate-300 mb-1" data-i18n="msgLabel">Your Message / Date</label>
+                        <textarea id="inquirerMsg" rows="2" required placeholder="Mention event date or specific requirements..." class="w-full text-xs px-3 py-2 rounded-xl border outline-none focus:border-amber-500 transition-all"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 rounded-xl shadow-lg flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-brands fa-whatsapp text-sm"></i> <span data-i18n="sendBtn">Send Inquiry via WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- 7. SCALABLE PRO UPDATES (Advanced Paid Features Chips) -->
+        <div class="px-5 pb-6">
+            <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2.5" data-i18n="proFeaturesTitle">Upgradeable Pro Features</h3>
+            <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-amber-500/10 text-amber-400 border border-amber-500/30">📅 Online Slot Booking</span>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-blue-500/10 text-blue-400 border border-blue-500/30">💳 UPI Payment Gateway</span>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">⭐ Live Reviews Sync</span>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-purple-500/10 text-purple-400 border border-purple-500/30">🎁 Loyalty Rewards</span>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-medium bg-pink-500/10 text-pink-400 border border-pink-500/30">🔔 Push Notifications</span>
+            </div>
+        </div>
+
+        <!-- 8. FOOTER CREDIT & VIEW COUNTER -->
+        <footer class="px-5 py-4 bg-black/40 border-t border-white/10 text-center space-y-1">
+            <p class="text-[11px] text-slate-400 font-medium">
+                Digital Business Card • <span class="text-amber-400 font-bold">रंजीत डिजिटल फोटो स्टूडियो</span>
+            </p>
+            <p id="viewCounterBadge" class="text-[10px] text-slate-500 font-semibold"></p>
+        </footer>
+
+    </main>
+
+    <!-- SUBSCRIPTION GATE MODAL (Triggered when view limit > 50) -->
+    <div id="subModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-amber-500/50 rounded-3xl p-6 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <div class="w-16 h-16 bg-amber-500/20 text-amber-400 rounded-full flex items-center justify-center mx-auto text-2xl">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white" data-i18n="modalTitle">Trial Limit Reached</h3>
+            <p class="text-xs text-slate-300" data-i18n="modalDesc">You have exhausted your 50 free card views trial limit. Upgrade now to unlock unlimited lifetime views and custom domain features!</p>
+            <a href="https://wa.me/918273808467?text=Hi,%20I%20want%20to%20upgrade%20my%20digital%20business%20card%20subscription%20plan." target="_blank" class="block w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs py-3 rounded-xl shadow-lg transition-all">
+                Upgrade Subscription Now <i class="fa-solid fa-arrow-right ml-1"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Dictionary for multi-language support (English & Hindi)
+        const translations = {
+            en: {
+                call: "Call",
+                whatsapp: "WhatsApp",
+                direction: "Directions",
+                inquiry: "Inquiry",
+                reviewsCount: "Based on 150+ Happy Client Reviews",
+                servicesTitle: "Popular Services & Packages",
+                orderBtn: "Order via WhatsApp",
+                s1_title: "1) Photo Frames & Canvas Prints",
+                s1_desc: "Customized designer photo frames, wall clocks & canvas prints.",
+                s2_title: "2) Birthday Shoot",
+                s2_desc: "Special kids & adult birthday party photography & videography.",
+                s3_title: "3) Wedding Shoot",
+                s3_desc: "Photography, videography and drone (coverage & albums Pendrive Video).",
+                s4_title: "4) Wedding Shoot Package",
+                s4_desc: "Wedding photography, traditional videography & candid shoot + Drone (coverage & Best albums, Pendrive Video + (1) photoframe).",
+                s5_title: "5) Wedding Shoot Premium Package",
+                s5_desc: "Wedding photography, traditional videography candid shoot & cinematic videography teaser and Drone (coverage & premium albums) pendrive video & 1 Teaser, 1 premium photoframe.",
+                hoursTitle: "Operating Hours",
+                hoursValue: "Monday - Sunday: 8:00 AM - 9:00 PM (Open All Days)",
+                addressTitle: "Studio Location",
+                addressValue: "Gram Basait, Kishani, Mainpuri, UP",
+                inquiryTitle: "Send Quick Inquiry",
+                nameLabel: "Your Name",
+                serviceLabel: "Select Service",
+                msgLabel: "Your Message / Date",
+                sendBtn: "Send Inquiry via WhatsApp",
+                proFeaturesTitle: "Upgradeable Pro Features",
+                modalTitle: "Trial Limit Reached",
+                modalDesc: "You have exhausted your 50 free card views trial limit. Upgrade now to unlock unlimited lifetime views and custom domain features!"
+            },
+            hi: {
+                call: "कॉल करें",
+                whatsapp: "व्हाट्सएप",
+                direction: "दिशा-निर्देश",
+                inquiry: "पूछताछ",
+                reviewsCount: "150+ संतुष्ट ग्राहकों की समीक्षाओं पर आधारित",
+                servicesTitle: "लोकप्रिय सेवाएं और पैकेज",
+                orderBtn: "व्हाट्सएप पर आर्डर करें",
+                s1_title: "1) फोटो फ्रेम & कैनवास प्रिंट",
+                s1_desc: "कस्टम डिज़ाइनर फोटो फ्रेम, वॉल क्लॉक और कैनवास प्रिंट।",
+                s2_title: "2) बर्थडे शूट",
+                s2_desc: "विशेष बच्चों और वयस्कों की जन्मदिन पार्टी फोटोग्राफी और वीडियोग्राफी।",
+                s3_title: "3) विवाह शूट",
+                s3_desc: "फोटोग्राफी, वीडियोग्राफी और ड्रोन (क कवरेज और एल्बम पेनड्राइव वीडियो)।",
+                s4_title: "4) विवाह शूट पैकेज",
+                s4_desc: "वेडिंग फोटोग्राफी, पारंपरिक वीडियोग्राफी और कैंडिड शूट + ड्रोन (कवरेज और बेहतरीन एल्बम, पेनड्राइव वीडियो + (1) फोटोफ्रेम)।",
+                s5_title: "5) विवाह शूट प्रीमियम पैकेज",
+                s5_desc: "वेडिंग फोटोग्राफी, पारंपरिक वीडियोग्राफी कैंडिड शूट और सिनेमैटिक वीडियोग्राफी टीज़र और ड्रोन (कवरेज और प्रीमियम एल्बम) पेनड्राइव वीडियो और 1 टीज़र, 1 प्रीमियम फोटोफ्रेम।",
+                hoursTitle: "कार्य करने का समय",
+                hoursValue: "सोमवार - रविवार: सुबह 8:00 - रात 9:00 (सातों दिन खुला)",
+                addressTitle: "स्टूडियो का पता",
+                addressValue: "ग्राम बसैत, किसनी, मैनपुरी, उत्तर प्रदेश",
+                inquiryTitle: "त्वरित पूछताछ भेजें",
+                nameLabel: "आपका नाम",
+                serviceLabel: "सेवा चुनें",
+                msgLabel: "आपका संदेश / दिनांक",
+                sendBtn: "व्हाट्सएप पर पूछताछ भेजें",
+                proFeaturesTitle: "अपग्रेडेबल प्रो फीचर्स",
+                modalTitle: "ट्रायल सीमा समाप्त",
+                modalDesc: "आपने अपने 50 मुफ्त कार्ड व्यूज़ ट्रायल की सीमा पूरी कर ली है। असीमित जीवनभर के व्यूज़ और कस्टम डोमेन सुविधाओं को अनलॉक करने के लिए अभी अपग्रेड करें!"
+            }
+        };
+
+        // Theme Switcher Function
+        function switchTheme(themeClass) {
+            document.body.className = themeClass + " font-sans antialiased min-h-screen flex flex-col items-center justify-start pb-12";
+            document.getElementById('themeSwitch').value = themeClass;
+            localStorage.setItem('preferred_theme', themeClass);
+        }
+
+        // Language Switcher Function
+        function switchLanguage(lang) {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerText = translations[lang][key];
+                }
+            });
+            document.getElementById('langSwitch').value = lang;
+            localStorage.setItem('preferred_lang', lang);
+        }
+
+        // Direct Service Order via WhatsApp
+        function orderService(itemName, itemPrice) {
+            const phone = "917536835809";
+            const text = `Hi, I want to order ${itemName} priced at ${itemPrice}. Please share details.`;
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        }
+
+        // General Inquiry Form Handler
+        function sendGeneralInquiry(e) {
+            e.preventDefault();
+            const name = document.getElementById('inquirerName').value;
+            const service = document.getElementById('inquirerService').value;
+            const msg = document.getElementById('inquirerMsg').value;
+
+            const phone = "917536835809";
+            const text = `Hello, my name is ${name}.\nService Interested: ${service}\nMessage/Details: ${msg}`;
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        }
+
+        // View Counter & Subscription Gate Logic
+        window.addEventListener('DOMContentLoaded', () => {
+            // Restore saved theme and language preferences if available
+            const savedTheme = localStorage.getItem('preferred_theme');
+            if (savedTheme) {
+                switchTheme(savedTheme);
+            }
+            const savedLang = localStorage.getItem('preferred_lang');
+            if (savedLang) {
+                switchLanguage(savedLang);
+            }
+
+            // LocalStorage View Counter up to 50 free limit
+            let views = localStorage.getItem('card_views_count');
+            if (!views) {
+                views = 1;
+            } else {
+                views = parseInt(views) + 1;
+            }
+            localStorage.setItem('card_views_count', views);
+
+            const badge = document.getElementById('viewCounterBadge');
+            badge.innerText = `Card Views: ${views} / 50 free limit`;
+
+            // Check subscription gate limit
+            if (views > 50) {
+                document.getElementById('subModal').classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
